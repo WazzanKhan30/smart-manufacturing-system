@@ -1,0 +1,14 @@
+# Virtual environment
+.venv/
+
+# Python caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Secrets (never commit)
+.env
+
+# Large data (never upload raw/processed data by default)
+data/raw/
+data/processed/
