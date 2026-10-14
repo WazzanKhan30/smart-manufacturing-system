@@ -1,0 +1,26 @@
+{
+  "model": "lightgbm",
+  "threshold": 0.725,
+  "threshold_rule": "max mean F1 on out-of-fold predictions, 5-fold x 3 repeats, grid step 0.025",
+  "scores_are_calibrated": false,
+  "n_train": 8000,
+  "n_train_failures": 271,
+  "feature_columns": [
+    "Type",
+    "Air temperature [K]",
+    "Process temperature [K]",
+    "Rotational speed [rpm]",
+    "Torque [Nm]",
+    "Tool wear [min]"
+  ],
+  "trained_utc": "2026-10-14T15:18:55+00:00",
+  "python": "3.12.1",
+  "packages": {
+    "pandas": "3.0.6",
+    "numpy": "2.5.3",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0",
+    "joblib": "1.6.0"
+  },
+  "data_note": "AI4I 2020 is SYNTHETIC data"
+}
