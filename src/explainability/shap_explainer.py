@@ -1,6 +1,12 @@
 """SHAP explanations for the saved failure model."""
 from __future__ import annotations
+import warnings
 
+warnings.filterwarnings(
+    "ignore",
+    message="LightGBM binary classifier with TreeExplainer shap values output has changed",
+    category=UserWarning,
+)
 import numpy as np
 import pandas as pd
 import shap
