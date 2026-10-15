@@ -6,3 +6,4 @@ scikit-learn
 jupyter
 ipykernelcatboost
 lightgbm
+shap

@@ -17,3 +17,9 @@
 - Columns: UDI, Product ID, Type, Air temperature [K], Process temperature [K],
   Rotational speed [rpm], Torque [Nm], Tool wear [min], Machine failure,
   TWF, HDF, PWF, OSF, RNF
+  ## Phase 5 - SHAP explainability (done)
+- shap 0.53.0, TreeExplainer on the saved LightGBM model (log-odds units)
+- Verified: base + sum(SHAP) matches raw margin (max diff 6e-14); sigmoid matches risk score
+- Global mean |SHAP|: Tool wear 0.92, Torque 0.86, Air temp 0.72, Rpm 0.70, Process temp 0.61, Type 0.18
+- Single-row explanation latency: median 39 ms, p95 47 ms (single laptop)
+- Caveat: SHAP shows model reliance, not physical causation; data is synthetic
