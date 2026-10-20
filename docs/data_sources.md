@@ -12,3 +12,13 @@
 - Citation (copied from the UCI CITE button on 
 10-10-2026):
  AI4I 2020 Predictive Maintenance Dataset [Dataset]. (2020). UCI Machine Learning Repository. https://doi.org/10.24432/C5HS5C.
+ 
+## NASA C-MAPSS Turbofan Engine Degradation Simulation
+- Source: NASA Prognostics Center of Excellence (PCoE) Data Set Repository
+- URL: https://www.nasa.gov/intelligent-systems-division/discovery-and-systems-health/pcoe/pcoe-data-set-repository/
+- Nature: SIMULATED turbofan engine data (not factory machinery, not real engines)
+- Download: 6.+Turbofan+Engine+Degradation+Simulation+Data+Set.zip (11.9 MB per browser)
+- Stored locally at: data/raw/cmapss_extracted/ (not committed to Git)
+- Citation: A. Saxena and K. Goebel (2008). "Turbofan Engine Degradation Simulation Data Set",
+  NASA Prognostics Data Repository, NASA Ames Research Center, Moffett Field, CA.
+- Licence: not stated on the page I was shown. Check the repository's terms before redistributing.
