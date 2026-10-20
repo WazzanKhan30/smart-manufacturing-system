@@ -24,7 +24,7 @@ from src.training.rul_eval import mae, nasa_score, rmse
 RESULTS_DIR = PROJECT_ROOT / "docs" / "results"
 SEED = 42
 CAPS = [None, 125, 150]
-N_CUTS = 5  # random truncation points per validation engine
+N_CUTS = 10  # random truncation points per validation engine
 
 
 def make_model() -> LGBMRegressor:
@@ -34,21 +34,18 @@ def make_model() -> LGBMRegressor:
         colsample_bytree=0.8, n_jobs=2, random_state=SEED, verbose=-1,
     )
 
-
 def truncation_rows(df: pd.DataFrame, rng: np.random.Generator) -> pd.DataFrame:
-    """Pick N_CUTS random rows per engine, mimicking test truncation.
-
-    Cuts are limited to cycles 30..(life-7) so the true RUL (life - cycle)
-    falls roughly in the 7..145+ range seen in the test set.
-    """
+    """Pick up to N_CUTS random rows per engine with true RUL in 7..145,
+    mimicking the test set's RUL range (7..145)."""
     picks = []
     for _, g in df.groupby("unit"):
         life = int(g["cycle"].max())
-        lo, hi = 30, max(31, life - 7)
+        lo, hi = max(30, life - 145), life - 7
+        if hi < lo:
+            continue
         cycles = rng.integers(lo, hi + 1, size=N_CUTS)
         picks.append(g[g["cycle"].isin(cycles)])
     return pd.concat(picks)
-
 
 def cv_score(train, feat_cols, cap, use_cols=None) -> dict:
     cols = use_cols or feat_cols

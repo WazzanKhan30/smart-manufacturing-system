@@ -23,3 +23,10 @@
 - Global mean |SHAP|: Tool wear 0.92, Torque 0.86, Air temp 0.72, Rpm 0.70, Process temp 0.61, Type 0.18
 - Single-row explanation latency: median 39 ms, p95 47 ms (single laptop)
 - Caveat: SHAP shows model reliance, not physical causation; data is synthetic
+## Phase 6 - C-MAPSS FD001 RUL (6a, 6b done)
+- Data: simulated turbofan, 100 train / 100 test engines; 6 constant sensors + s_6 dropped
+- Features: past-only rolling mean/std (5, 15), 10-cycle diff, cycle (85 features); leakage guard passed
+- Validation: GroupKFold by engine, cuts with true RUL 7..145 (first protocol allowed up to ~330 and was corrected)
+- Cap comparison CV RMSE: none 28.8, 125 20.6, 150 22.7; chosen 125
+- Test (100 engines, scored once with chosen cap): RMSE 18.23, MAE 13.30, NASA 582; CI 15.5-21.0
+- Caveats: FD001 only; protocol changed after first test look; simulation, not factory data
