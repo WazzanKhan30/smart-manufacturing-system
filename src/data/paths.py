@@ -11,3 +11,4 @@ DATA_PROCESSED = PROJECT_ROOT / "data" / "processed"
 MODELS_DIR = PROJECT_ROOT / "models"
 
 AI4I_CSV = DATA_RAW / "ai4i2020.csv"
+CMAPSS_DIR = DATA_RAW / "cmapss"
