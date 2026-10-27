@@ -29,4 +29,10 @@
 - Validation: GroupKFold by engine, cuts with true RUL 7..145 (first protocol allowed up to ~330 and was corrected)
 - Cap comparison CV RMSE: none 28.8, 125 20.6, 150 22.7; chosen 125
 - Test (100 engines, scored once with chosen cap): RMSE 18.23, MAE 13.30, NASA 582; CI 15.5-21.0
-- Caveats: FD001 only; protocol changed after first test look; simulation, not factory data
+- Caveats: FD001 only; protocol changed after first test look; simulation, not factory datav
+## Phase 6c - RUL model saved (done)
+- Saved models/rul_lightgbm_fd001.joblib (582 KB, cap 125, trained on 100 FD001 engines)
+- Loader src/prediction/rul_model.py takes one engine's history, flags histories < 30 cycles
+- Reload test on 100 test engines: RMSE 18.23, MAE 13.30, NASA 582 (matches 6b)
+- Input validation: missing column, multiple engines, unordered cycles all rejected
+- Caveat: predictions cannot exceed 125; FD001 only; simulated turbofan data
