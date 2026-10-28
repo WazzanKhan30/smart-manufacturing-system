@@ -23,14 +23,14 @@
   NASA Prognostics Data Repository, NASA Ames Research Center, Moffett Field, CA.
 - Licence: not stated on the page I was shown. Check the repository's terms before redistributing.
 
+
 ## IMS Bearing Dataset (NASA Open Data Portal)
 - Source: NASA Open Data Portal, "IMS Bearings"
 - URL: https://data.nasa.gov/dataset/ims-bearings
 - Provider: Center for Intelligent Maintenance Systems (IMS), University of Cincinnati
 - Nature: REAL run-to-failure vibration data from a laboratory test rig (not an industrial plant)
-- Download: IMS.zip
+- Download: IMS.zip, 1,061,902,801 bytes, containing 1st_test.rar, 2nd_test.rar, 3rd_test.rar
 - Stored locally at: data/raw/ims/ (not committed to Git)
-- Licence/terms: not seen yet. Check the page's Additional Info before redistributing.
-- Citation: take it from the page or the dataset readme; do not invent one.
-- Download size: 1,061,902,801 bytes (IMS.zip), containing 1st_test.rar, 2nd_test.rar, 3rd_test.rar
-- Licence/terms: still to be checked on the NASA data page (Additional Info section)
+- Test 2 extracted: 984 files, 544,618,480 bytes (verified with 7-Zip)
+- Licence/terms: not yet checked on the NASA page (Additional Info section)
+- Citation: take it from the page or the readme PDF; do not invent one.
