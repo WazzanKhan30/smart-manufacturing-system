@@ -12,3 +12,5 @@ MODELS_DIR = PROJECT_ROOT / "models"
 
 AI4I_CSV = DATA_RAW / "ai4i2020.csv"
 CMAPSS_DIR = DATA_RAW / "cmapss"
+IMS_DIR = DATA_RAW / "ims"
+IMS_TEST2_DIR = IMS_DIR / "2nd_test"
