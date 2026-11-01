@@ -32,5 +32,6 @@
 - Download: IMS.zip, 1,061,902,801 bytes, containing 1st_test.rar, 2nd_test.rar, 3rd_test.rar
 - Stored locally at: data/raw/ims/ (not committed to Git)
 - Test 2 extracted: 984 files, 544,618,480 bytes (verified with 7-Zip)
-- Licence/terms: not yet checked on the NASA page (Additional Info section)
+- Licence/terms: NASA page lists license field as https://www.usa.gov/government-works (not read by me; verify before redistribution)
+- Rig facts (readme): 2000 RPM constant, 6000 lbs radial load, Rexnord ZA-2115 bearings; sets 2 and 3 use one accelerometer per bearing
 - Citation: take it from the page or the readme PDF; do not invent one.
