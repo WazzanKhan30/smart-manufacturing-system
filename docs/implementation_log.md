@@ -55,3 +55,11 @@
 - Common mode: all four scores rose; bearing 1 excess over the others only +0.04
 - Spectrum (20 kHz): bearing 1 centroid 3053->3594 Hz; bearings 2-4 fell; descriptive, one run
 - Conclusion: Isolation Forest baseline is fragile, not validated as a detector
+
+## Phase 7 - IMS bearing analysis (done)
+- Data: IMS test 2 (real lab run-to-failure), 984 snapshots, bearing 1 outer-race failure at end
+- 7a/7b: Isolation Forest baseline on time and band features; healthy bearings also alarmed in all 9 settings, so not reliable
+- 7c: envelope spectrum at the outer-race frequency (observed peak 231.4 Hz; papers say 236 Hz)
+- Combined rule (2000-5000 and 5000-9000 Hz both above ratio 10, 5 consecutive snapshots): bearing 1 alarms 58.2 h before end, bearings 2-4 no alarm
+- Saved: src/prediction/bearing_health.py (scorer, 47 ms median per snapshot), src/features/envelope.py
+- Caveats: one run, one rig; window, threshold and bands chosen after seeing that run; not validated elsewhere
