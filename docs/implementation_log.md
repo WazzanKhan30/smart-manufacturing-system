@@ -36,3 +36,9 @@
 - Reload test on 100 test engines: RMSE 18.23, MAE 13.30, NASA 582 (matches 6b)
 - Input validation: missing column, multiple engines, unordered cycles all rejected
 - Caveat: predictions cannot exceed 125; FD001 only; simulated turbofan data
+## Phase 7a - IMS test 2 baseline (done)
+- Data: IMS test 2 (real lab run-to-failure), 984 snapshots, 10 min apart, 20,480 samples x 4 channels, bearing 1 outer-race failure at end (readme)
+- Features: 17 per bearing (time-domain + 8 band-power fractions of Nyquist + centroid), 68 total; 0 files rejected
+- Baseline: per-bearing Isolation Forest, trained on first 200 snapshots, threshold = 99th percentile, alarm after 5 consecutive exceedances
+- Result: bearing 1 alarmed 55.3 h before end, but healthy bearings 2-4 also alarmed (26.7 h, 17.8 h, 43.7 h before end)
+- Caveats: one run, one rig, no per-snapshot labels; healthy window, quantile and run length untuned
