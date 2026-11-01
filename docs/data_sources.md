@@ -35,3 +35,13 @@
 - Licence/terms: NASA page lists license field as https://www.usa.gov/government-works (not read by me; verify before redistribution)
 - Rig facts (readme): 2000 RPM constant, 6000 lbs radial load, Rexnord ZA-2115 bearings; sets 2 and 3 use one accelerometer per bearing
 - Citation: take it from the page or the readme PDF; do not invent one.
+
+### IMS bearing geometry and fault frequencies (Rexnord ZA-2115)
+- Rollers per row: 16; pitch diameter 2.815 in (71.5 mm); roller diameter 0.331 in (8.4 mm); contact angle 15.17 deg
+  Source: EUSIPCO 2018 paper, https://new.eurasip.org/Proceedings/Eusipco/Eusipco2018/papers/1570439411.pdf
+- Shaft speed 2000 RPM = 33.3 Hz (IMS readme)
+- Fault frequencies reported: BPFO 236 Hz, BPFI 297 Hz, BSF x2 278 Hz
+  Source: arXiv 1910.13764, https://arxiv.org/pdf/1910.13764
+- My own check with the standard formulas: BPFO about 236.4 Hz, BPFI about 296.9 Hz (match);
+  BSF x2 about 280 Hz (differs slightly from 278 Hz, cause not established)
+- Note: these come from papers that analysed the dataset, not from the manufacturer datasheet

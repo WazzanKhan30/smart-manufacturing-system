@@ -42,3 +42,16 @@
 - Baseline: per-bearing Isolation Forest, trained on first 200 snapshots, threshold = 99th percentile, alarm after 5 consecutive exceedances
 - Result: bearing 1 alarmed 55.3 h before end, but healthy bearings 2-4 also alarmed (26.7 h, 17.8 h, 43.7 h before end)
 - Caveats: one run, one rig, no per-snapshot labels; healthy window, quantile and run length untuned
+## Phase 7b - IMS sensitivity (done)
+- Swept training window (100/200/400) x quantile (0.95/0.99/0.999)
+- Bearing 1 first alarm 46-75 h before end in all settings; healthy bearings 2-4 also alarmed in all 9 settings (as late as 1.5 h at q=0.999)
+- Common-mode: all four scores rose; bearing 1 excess over the others only +0.04
+- Spectrum (20 kHz): bearing 1 centroid 3053->3594 Hz; bearings 2-4 fell; descriptive, one run
+- Conclusion: baseline fragile, not validated as a detector
+
+## Phase 7b - IMS sensitivity (done)
+- Swept training window (100/200/400) x quantile (0.95/0.99/0.999)
+- Bearing 1 first alarm 46-75 h before end in all settings; healthy bearings 2-4 also alarmed in all 9 settings
+- Common mode: all four scores rose; bearing 1 excess over the others only +0.04
+- Spectrum (20 kHz): bearing 1 centroid 3053->3594 Hz; bearings 2-4 fell; descriptive, one run
+- Conclusion: Isolation Forest baseline is fragile, not validated as a detector
