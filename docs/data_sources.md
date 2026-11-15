@@ -45,3 +45,20 @@
 - My own check with the standard formulas: BPFO about 236.4 Hz, BPFI about 296.9 Hz (match);
   BSF x2 about 280 Hz (differs slightly from 278 Hz, cause not established)
 - Note: these come from papers that analysed the dataset, not from the manufacturer datasheet
+
+
+## Knowledge-base documents (RAG)
+Stored locally at data/raw/manuals/ (not committed to Git).
+
+1. Gwiazda A., Topolska S., Rakowska W. "Analysis of defects arising during exploitating of elements of rolling bearings."
+   IOP Conf. Series: Materials Science and Engineering 1182 (2021) 012028. DOI 10.1088/1757-899X/1182/1/012028
+   Licence: Creative Commons Attribution 3.0. Further distribution must maintain attribution to the author(s),
+   title, journal citation and DOI.
+2. Matania O., Bachar L., Bechhoefer E., Bortman J. "Signal Processing for the Condition-Based Maintenance of
+   Rotating Machines via Vibration Analysis: A Tutorial." Sensors 24(2), 454 (2024). DOI 10.3390/s24020454
+   Licence: Creative Commons Attribution (CC BY 4.0), open access, MDPI.
+3. Hou X., Liu Y., Li T., Liu C., Zhang Z., Tao C. "Root Cause Failure Analysis of Deep-Groove Ball Bearing Used in a
+   Governor." Applied Sciences 2022, 12, 9658.
+   Licence: Creative Commons Attribution (CC BY 4.0), open access, MDPI.
+- Scope: general literature on bearing defects, lubrication and vibration analysis. Paper 3 concerns one specific
+  aeroengine governor bearing. None of these is a manual for a specific machine model.
