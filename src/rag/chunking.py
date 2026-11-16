@@ -4,8 +4,8 @@ from __future__ import annotations
 import re
 import unicodedata
 
-WINDOW_WORDS = 150
-STEP_WORDS = 120
+WINDOW_WORDS = 110
+STEP_WORDS = 90
 MIN_PAGE_WORDS = 20
 
 # Running headers seen in the extraction output (page number varies).

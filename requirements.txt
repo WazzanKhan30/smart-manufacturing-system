@@ -8,3 +8,5 @@ ipykernelcatboost
 lightgbm
 shap
 pypdf
+sentence-transformers
+faiss-cpu
