@@ -1,0 +1,13 @@
+id,answerable,question,top1_score,top1,first_hit_rank,score_of_first_hit
+q01,yes,What happens to a bearing when lubrication is insufficient?,0.7145589590072632,gwiazda_2021 p.2,1.0,0.7145589590072632
+q02,yes,How is an envelope spectrum used to detect bearing faults?,0.6071901321411133,matania_2024 p.13,1.0,0.6071901321411133
+q03,yes,What caused the contact fatigue spalling on the inner ring raceway?,0.6959556341171265,hou_2022 p.5,1.0,0.6959556341171265
+q04,yes,What is time synchronous averaging?,0.6417608261108398,matania_2024 p.8,1.0,0.6417608261108398
+q05,yes,What was the root cause of the governor bearing failure?,0.6105315685272217,hou_2022 p.2,2.0,0.5949112176895142
+q06,yes,What was the failure mode of the bearing cage?,0.6358071565628052,hou_2022 p.2,5.0,0.5669592618942261
+q07,yes,What are the formulas for the bearing fault frequencies?,0.6936899423599243,matania_2024 p.11,1.0,0.6936899423599243
+q08,yes,What are false Brinell impressions?,0.324773907661438,gwiazda_2021 p.5,1.0,0.324773907661438
+q09,no,How do I bake a chocolate cake?,0.10734465718269348,hou_2022 p.15,,
+q10,no,What is the outer race fault frequency of the Rexnord ZA-2115 bearing?,0.597503662109375,matania_2024 p.11,,
+q11,no,How do I align a motor coupling?,0.3358415365219116,hou_2022 p.2,,
+q12,no,What does the IMS test 2 dataset contain?,0.2854048013687134,matania_2024 p.4,,
