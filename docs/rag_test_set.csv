@@ -11,3 +11,10 @@ q09,"How do I bake a chocolate cake?",no,,
 q10,"What is the outer race fault frequency of the Rexnord ZA-2115 bearing?",no,,
 q11,"How do I align a motor coupling?",no,,
 q12,"What does the IMS test 2 dataset contain?",no,,
+q13,"What were the maximum axial load and rotational speed of the failed governor bearing?",yes,hou_2022,2;3
+q14,"How can the unqualified machining of the spring end face be prevented?",yes,hou_2022,3;14
+q15,"What are bearing tones?",yes,matania_2024,11
+q16,"What was the main cause of the failure in the motor case study?",yes,gwiazda_2021,7
+q17,"What is the rated life of a 6205 deep-groove ball bearing?",no,,
+q18,"What vibration level in mm/s should trigger bearing replacement?",no,,
+q19,"How often should a governor bearing be inspected?",no,,
