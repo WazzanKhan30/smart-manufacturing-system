@@ -1,4 +1,4 @@
-"""Evidence-only answers: verbatim sentences with sources, never generated text."""
+"""Evidence-only answers: verbatim text with sources, never generated text."""
 from __future__ import annotations
 
 import re
@@ -82,6 +82,7 @@ class EvidenceAnswerer:
                 "citation": res["citation"],
                 "doi": res["doi"],
                 "licence": res["licence"],
+                "scope": res["scope"],
             })
             if len(picked) == TOP_SENTENCES:
                 break
@@ -90,13 +91,14 @@ class EvidenceAnswerer:
         base["evidence"] = picked
         base["warnings"].append(
             "These are the closest passages found. They may not answer the question; "
-            "check the quoted text.")
+            "read the quoted text before relying on it.")
         if unknown:
             base["warnings"].append(
                 f"Words from the question that appear nowhere in the knowledge base: {unknown}")
-        for res in results:
-            if res["scope"].startswith("ONE") and res["source_id"] not in " ".join(base["warnings"]):
+        warned = set()
+        for p in picked:  # warn only about sources that are actually shown
+            if p["scope"].startswith("ONE") and p["source_id"] not in warned:
+                warned.add(p["source_id"])
                 base["warnings"].append(
-                    f"{res['source_id']} describes one specific case ({res['scope']}); "
-                    "do not generalise it to other machines.")
+                    f"{p['source_id']} covers a single case: {p['scope']}.")
         return base
