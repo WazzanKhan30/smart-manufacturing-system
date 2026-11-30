@@ -67,7 +67,7 @@
 ## Phase 8 - RAG knowledge base (done, evidence-only)
 - Sources: 3 open-access papers (CC BY 3.0 / 4.0), recorded with licences in data_sources.md; PDFs kept out of Git
 - Pipeline: pypdf extraction (PDF page numbers), header and reference-list removal, 110-word chunks (max 230 tokens, limit 256), all-MiniLM-L6-v2 embeddings, FAISS exact index, 225 chunks
-- Hand-checked test set: 19 questions (12 answerable, 7 not). Expected page in top 1/3/5: 9/12, 12/12, 12/12. Small set; expected pages for q01-q04 were drafted from retriever output
+- Hand-checked test set: 19 questions (12 answerable, 7 not). Expected page in top 1/3/5: 10/12, 12/12, 12/12 (MRR 0.917, one run). Small set; expected pages for q01-q04 were drafted from retriever output
 - Unanswerable questions: similarity scores overlap with answerable ones (near-miss q17 scored 0.670), so no score cutoff works; the unknown-terms check caught 6 of 7 but flagged 3 of 12 answerable ones; only the off-topic cake question is rejected outright
 - Design: evidence-only (verbatim passages, source, PDF page, licence), no generated text; closest passages always carry a warning to read before relying
 - Known limits: sentence ranking can miss the best passage (q05); PDF text has residual spacing noise; no check of whether a passage answers the question
