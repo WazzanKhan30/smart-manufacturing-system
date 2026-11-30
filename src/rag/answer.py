@@ -69,7 +69,7 @@ class EvidenceAnswerer:
         for i in sims.argsort()[::-1]:
             sentence, res = candidates[int(i)]
             key = sentence.lower()
-                        if any(key in s or s in key for s in seen):
+            if any(key in s or s in key for s in seen):
                 continue  # overlapping chunks repeat sentences
             if any(p["chunk_id"] == res["chunk_id"] for p in picked):
                 continue  # show each passage only once
