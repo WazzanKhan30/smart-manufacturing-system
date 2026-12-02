@@ -11,4 +11,4 @@ __pycache__/
 
 # Large data (never upload raw/processed data by default)
 data/raw/
-data/processed/
+data/processed/*.lnk
