@@ -10,3 +10,4 @@ shap
 pypdf
 sentence-transformers
 faiss-cpu
+pydantic

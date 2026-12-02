@@ -42,6 +42,19 @@ class BearingHealthScorer:
     def reset(self) -> None:
         self._streak = [0] * self.n_channels
 
+    def snapshot_streaks(self) -> list[int]:
+        return self._streak.copy()
+
+    def restore_streaks(self, streaks: list[int]) -> None:
+        if len(streaks) != self.n_channels:
+            raise ValueError(f"expected {self.n_channels} streak counters")
+        if any(
+            not isinstance(streak, int) or isinstance(streak, bool) or streak < 0
+            for streak in streaks
+        ):
+            raise ValueError("streak counters must be non-negative integers")
+        self._streak = streaks.copy()
+
     def update_status(self, channel: int, flagged: bool) -> str:
         """Update the streak for one channel and return its status."""
         self._streak[channel] = self._streak[channel] + 1 if flagged else 0
